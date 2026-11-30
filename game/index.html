@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Isle — a tiny survival game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0c1a12; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100%; }
+  canvas { background: #79b264; image-rendering: pixelated; box-shadow: 0 0 0 4px #20351f, 0 12px 40px rgba(0,0,0,.6); }
+  #help { position: fixed; left: 12px; bottom: 10px; color: #cfe8c9; font: 12px/1.5 system-ui, sans-serif; opacity: .75; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="600"></canvas></div>
+<div id="help">WASD / arrows — move &nbsp;·&nbsp; E — gather &nbsp;·&nbsp; B — build &nbsp;·&nbsp; Q — eat berry &nbsp;·&nbsp; Z — sleep in shelter &nbsp;·&nbsp; R — restart</div>
+<script src="src/config.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
